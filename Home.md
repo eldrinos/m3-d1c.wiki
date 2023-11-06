@@ -6,7 +6,7 @@ Yeah that's all we got...for now.
 
 To find document files directly, check the `documents/` folder in the repo. Direct links will be below.
 
-#Manuals, Instructions, Etc.
+# Manuals, Instructions, Etc.
 
 # Lore
 
